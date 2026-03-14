@@ -1,0 +1,381 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Webdevc#\\HospitalManagementSolution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C6F63084-AE6E-DEF3-B8EA-88F7229552C4}|Hospital.Application\\Hospital.Application.csproj|d:\\webdevc#\\hospitalmanagementsolution\\hospital.application\\services\\patientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6F63084-AE6E-DEF3-B8EA-88F7229552C4}|Hospital.Application\\Hospital.Application.csproj|solutionrelative:hospital.application\\services\\patientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6F63084-AE6E-DEF3-B8EA-88F7229552C4}|Hospital.Application\\Hospital.Application.csproj|d:\\webdevc#\\hospitalmanagementsolution\\hospital.application\\services\\doctorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6F63084-AE6E-DEF3-B8EA-88F7229552C4}|Hospital.Application\\Hospital.Application.csproj|solutionrelative:hospital.application\\services\\doctorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E01ED03-BC5F-2D88-2EA7-EDA97D4D44E4}|Hospital.Infrastructure\\Hospital.Infrastructure.csproj|d:\\webdevc#\\hospitalmanagementsolution\\hospital.infrastructure\\repositories\\patientrepositorymemory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E01ED03-BC5F-2D88-2EA7-EDA97D4D44E4}|Hospital.Infrastructure\\Hospital.Infrastructure.csproj|solutionrelative:hospital.infrastructure\\repositories\\patientrepositorymemory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E01ED03-BC5F-2D88-2EA7-EDA97D4D44E4}|Hospital.Infrastructure\\Hospital.Infrastructure.csproj|d:\\webdevc#\\hospitalmanagementsolution\\hospital.infrastructure\\repositories\\patientrepositoryef.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E01ED03-BC5F-2D88-2EA7-EDA97D4D44E4}|Hospital.Infrastructure\\Hospital.Infrastructure.csproj|solutionrelative:hospital.infrastructure\\repositories\\patientrepositoryef.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E01ED03-BC5F-2D88-2EA7-EDA97D4D44E4}|Hospital.Infrastructure\\Hospital.Infrastructure.csproj|d:\\webdevc#\\hospitalmanagementsolution\\hospital.infrastructure\\repositories\\patientrepositoryado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E01ED03-BC5F-2D88-2EA7-EDA97D4D44E4}|Hospital.Infrastructure\\Hospital.Infrastructure.csproj|solutionrelative:hospital.infrastructure\\repositories\\patientrepositoryado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E01ED03-BC5F-2D88-2EA7-EDA97D4D44E4}|Hospital.Infrastructure\\Hospital.Infrastructure.csproj|d:\\webdevc#\\hospitalmanagementsolution\\hospital.infrastructure\\repositories\\doctorrepositorymemory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E01ED03-BC5F-2D88-2EA7-EDA97D4D44E4}|Hospital.Infrastructure\\Hospital.Infrastructure.csproj|solutionrelative:hospital.infrastructure\\repositories\\doctorrepositorymemory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E01ED03-BC5F-2D88-2EA7-EDA97D4D44E4}|Hospital.Infrastructure\\Hospital.Infrastructure.csproj|d:\\webdevc#\\hospitalmanagementsolution\\hospital.infrastructure\\repositories\\doctorrepositoryado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E01ED03-BC5F-2D88-2EA7-EDA97D4D44E4}|Hospital.Infrastructure\\Hospital.Infrastructure.csproj|solutionrelative:hospital.infrastructure\\repositories\\doctorrepositoryado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E01ED03-BC5F-2D88-2EA7-EDA97D4D44E4}|Hospital.Infrastructure\\Hospital.Infrastructure.csproj|d:\\webdevc#\\hospitalmanagementsolution\\hospital.infrastructure\\repositories\\doctorrepositoryef.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E01ED03-BC5F-2D88-2EA7-EDA97D4D44E4}|Hospital.Infrastructure\\Hospital.Infrastructure.csproj|solutionrelative:hospital.infrastructure\\repositories\\doctorrepositoryef.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F450E52-4A8E-61CC-7BA9-42E9DBB580A6}|Hospital.Core\\Hospital.Core.csproj|d:\\webdevc#\\hospitalmanagementsolution\\hospital.core\\entities\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F450E52-4A8E-61CC-7BA9-42E9DBB580A6}|Hospital.Core\\Hospital.Core.csproj|solutionrelative:hospital.core\\entities\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F450E52-4A8E-61CC-7BA9-42E9DBB580A6}|Hospital.Core\\Hospital.Core.csproj|d:\\webdevc#\\hospitalmanagementsolution\\hospital.core\\entities\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F450E52-4A8E-61CC-7BA9-42E9DBB580A6}|Hospital.Core\\Hospital.Core.csproj|solutionrelative:hospital.core\\entities\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F450E52-4A8E-61CC-7BA9-42E9DBB580A6}|Hospital.Core\\Hospital.Core.csproj|d:\\webdevc#\\hospitalmanagementsolution\\hospital.core\\interfaces\\idoctorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F450E52-4A8E-61CC-7BA9-42E9DBB580A6}|Hospital.Core\\Hospital.Core.csproj|solutionrelative:hospital.core\\interfaces\\idoctorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E01ED03-BC5F-2D88-2EA7-EDA97D4D44E4}|Hospital.Infrastructure\\Hospital.Infrastructure.csproj|d:\\webdevc#\\hospitalmanagementsolution\\hospital.infrastructure\\hospital.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1E01ED03-BC5F-2D88-2EA7-EDA97D4D44E4}|Hospital.Infrastructure\\Hospital.Infrastructure.csproj|solutionrelative:hospital.infrastructure\\hospital.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A889FD3-1D73-021A-6705-7064F0852B31}|Hospital.ConsoleApp\\Hospital.ConsoleApp.csproj|d:\\webdevc#\\hospitalmanagementsolution\\hospital.consoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A889FD3-1D73-021A-6705-7064F0852B31}|Hospital.ConsoleApp\\Hospital.ConsoleApp.csproj|solutionrelative:hospital.consoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F450E52-4A8E-61CC-7BA9-42E9DBB580A6}|Hospital.Core\\Hospital.Core.csproj|d:\\webdevc#\\hospitalmanagementsolution\\hospital.core\\interfaces\\ipatientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F450E52-4A8E-61CC-7BA9-42E9DBB580A6}|Hospital.Core\\Hospital.Core.csproj|solutionrelative:hospital.core\\interfaces\\ipatientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F450E52-4A8E-61CC-7BA9-42E9DBB580A6}|Hospital.Core\\Hospital.Core.csproj|d:\\webdevc#\\hospitalmanagementsolution\\hospital.core\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F450E52-4A8E-61CC-7BA9-42E9DBB580A6}|Hospital.Core\\Hospital.Core.csproj|solutionrelative:hospital.core\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E01ED03-BC5F-2D88-2EA7-EDA97D4D44E4}|Hospital.Infrastructure\\Hospital.Infrastructure.csproj|d:\\webdevc#\\hospitalmanagementsolution\\hospital.infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E01ED03-BC5F-2D88-2EA7-EDA97D4D44E4}|Hospital.Infrastructure\\Hospital.Infrastructure.csproj|solutionrelative:hospital.infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E01ED03-BC5F-2D88-2EA7-EDA97D4D44E4}|Hospital.Infrastructure\\Hospital.Infrastructure.csproj|d:\\webdevc#\\hospitalmanagementsolution\\hospital.infrastructure\\logging\\logger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E01ED03-BC5F-2D88-2EA7-EDA97D4D44E4}|Hospital.Infrastructure\\Hospital.Infrastructure.csproj|solutionrelative:hospital.infrastructure\\logging\\logger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6F63084-AE6E-DEF3-B8EA-88F7229552C4}|Hospital.Application\\Hospital.Application.csproj|d:\\webdevc#\\hospitalmanagementsolution\\hospital.application\\hospital.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C6F63084-AE6E-DEF3-B8EA-88F7229552C4}|Hospital.Application\\Hospital.Application.csproj|solutionrelative:hospital.application\\hospital.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E01ED03-BC5F-2D88-2EA7-EDA97D4D44E4}|Hospital.Infrastructure\\Hospital.Infrastructure.csproj|d:\\webdevc#\\hospitalmanagementsolution\\hospital.infrastructure\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E01ED03-BC5F-2D88-2EA7-EDA97D4D44E4}|Hospital.Infrastructure\\Hospital.Infrastructure.csproj|solutionrelative:hospital.infrastructure\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6F63084-AE6E-DEF3-B8EA-88F7229552C4}|Hospital.Application\\Hospital.Application.csproj|d:\\webdevc#\\hospitalmanagementsolution\\hospital.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6F63084-AE6E-DEF3-B8EA-88F7229552C4}|Hospital.Application\\Hospital.Application.csproj|solutionrelative:hospital.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F450E52-4A8E-61CC-7BA9-42E9DBB580A6}|Hospital.Core\\Hospital.Core.csproj|d:\\webdevc#\\hospitalmanagementsolution\\hospital.core\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F450E52-4A8E-61CC-7BA9-42E9DBB580A6}|Hospital.Core\\Hospital.Core.csproj|solutionrelative:hospital.core\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PatientRepositoryADO.cs",
+              "DocumentMoniker": "D:\\Webdevc#\\HospitalManagementSolution\\Hospital.Infrastructure\\Repositories\\PatientRepositoryADO.cs",
+              "RelativeDocumentMoniker": "Hospital.Infrastructure\\Repositories\\PatientRepositoryADO.cs",
+              "ToolTip": "D:\\Webdevc#\\HospitalManagementSolution\\Hospital.Infrastructure\\Repositories\\PatientRepositoryADO.cs",
+              "RelativeToolTip": "Hospital.Infrastructure\\Repositories\\PatientRepositoryADO.cs",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAowCwAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T17:52:47.631Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PatientRepositoryEF.cs",
+              "DocumentMoniker": "D:\\Webdevc#\\HospitalManagementSolution\\Hospital.Infrastructure\\Repositories\\PatientRepositoryEF.cs",
+              "RelativeDocumentMoniker": "Hospital.Infrastructure\\Repositories\\PatientRepositoryEF.cs",
+              "ToolTip": "D:\\Webdevc#\\HospitalManagementSolution\\Hospital.Infrastructure\\Repositories\\PatientRepositoryEF.cs",
+              "RelativeToolTip": "Hospital.Infrastructure\\Repositories\\PatientRepositoryEF.cs",
+              "ViewState": "AgIAAGcAAAAAAAAAAAA/wIcAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T16:32:42.878Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PatientRepositoryMemory.cs",
+              "DocumentMoniker": "D:\\Webdevc#\\HospitalManagementSolution\\Hospital.Infrastructure\\Repositories\\PatientRepositoryMemory.cs",
+              "RelativeDocumentMoniker": "Hospital.Infrastructure\\Repositories\\PatientRepositoryMemory.cs",
+              "ToolTip": "D:\\Webdevc#\\HospitalManagementSolution\\Hospital.Infrastructure\\Repositories\\PatientRepositoryMemory.cs",
+              "RelativeToolTip": "Hospital.Infrastructure\\Repositories\\PatientRepositoryMemory.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAgwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T17:53:58.808Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DoctorService.cs",
+              "DocumentMoniker": "D:\\Webdevc#\\HospitalManagementSolution\\Hospital.Application\\Services\\DoctorService.cs",
+              "RelativeDocumentMoniker": "Hospital.Application\\Services\\DoctorService.cs",
+              "ToolTip": "D:\\Webdevc#\\HospitalManagementSolution\\Hospital.Application\\Services\\DoctorService.cs",
+              "RelativeToolTip": "Hospital.Application\\Services\\DoctorService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T18:26:36.189Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PatientService.cs",
+              "DocumentMoniker": "D:\\Webdevc#\\HospitalManagementSolution\\Hospital.Application\\Services\\PatientService.cs",
+              "RelativeDocumentMoniker": "Hospital.Application\\Services\\PatientService.cs",
+              "ToolTip": "D:\\Webdevc#\\HospitalManagementSolution\\Hospital.Application\\Services\\PatientService.cs",
+              "RelativeToolTip": "Hospital.Application\\Services\\PatientService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T18:27:44.867Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DoctorRepositoryMemory.cs",
+              "DocumentMoniker": "D:\\Webdevc#\\HospitalManagementSolution\\Hospital.Infrastructure\\Repositories\\DoctorRepositoryMemory.cs",
+              "RelativeDocumentMoniker": "Hospital.Infrastructure\\Repositories\\DoctorRepositoryMemory.cs",
+              "ToolTip": "D:\\Webdevc#\\HospitalManagementSolution\\Hospital.Infrastructure\\Repositories\\DoctorRepositoryMemory.cs",
+              "RelativeToolTip": "Hospital.Infrastructure\\Repositories\\DoctorRepositoryMemory.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBkAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T17:52:23.167Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DoctorRepositoryADO.cs",
+              "DocumentMoniker": "D:\\Webdevc#\\HospitalManagementSolution\\Hospital.Infrastructure\\Repositories\\DoctorRepositoryADO.cs",
+              "RelativeDocumentMoniker": "Hospital.Infrastructure\\Repositories\\DoctorRepositoryADO.cs",
+              "ToolTip": "D:\\Webdevc#\\HospitalManagementSolution\\Hospital.Infrastructure\\Repositories\\DoctorRepositoryADO.cs",
+              "RelativeToolTip": "Hospital.Infrastructure\\Repositories\\DoctorRepositoryADO.cs",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAowDcAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T17:51:39.741Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DoctorRepositoryEF.cs",
+              "DocumentMoniker": "D:\\Webdevc#\\HospitalManagementSolution\\Hospital.Infrastructure\\Repositories\\DoctorRepositoryEF.cs",
+              "RelativeDocumentMoniker": "Hospital.Infrastructure\\Repositories\\DoctorRepositoryEF.cs",
+              "ToolTip": "D:\\Webdevc#\\HospitalManagementSolution\\Hospital.Infrastructure\\Repositories\\DoctorRepositoryEF.cs",
+              "RelativeToolTip": "Hospital.Infrastructure\\Repositories\\DoctorRepositoryEF.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAswHcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T17:52:05.537Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Patient.cs",
+              "DocumentMoniker": "D:\\Webdevc#\\HospitalManagementSolution\\Hospital.Core\\Entities\\Patient.cs",
+              "RelativeDocumentMoniker": "Hospital.Core\\Entities\\Patient.cs",
+              "ToolTip": "D:\\Webdevc#\\HospitalManagementSolution\\Hospital.Core\\Entities\\Patient.cs",
+              "RelativeToolTip": "Hospital.Core\\Entities\\Patient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T04:44:24.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Doctor.cs",
+              "DocumentMoniker": "D:\\Webdevc#\\HospitalManagementSolution\\Hospital.Core\\Entities\\Doctor.cs",
+              "RelativeDocumentMoniker": "Hospital.Core\\Entities\\Doctor.cs",
+              "ToolTip": "D:\\Webdevc#\\HospitalManagementSolution\\Hospital.Core\\Entities\\Doctor.cs",
+              "RelativeToolTip": "Hospital.Core\\Entities\\Doctor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T04:44:20.976Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IDoctorService.cs",
+              "DocumentMoniker": "D:\\Webdevc#\\HospitalManagementSolution\\Hospital.Core\\Interfaces\\IDoctorService.cs",
+              "RelativeDocumentMoniker": "Hospital.Core\\Interfaces\\IDoctorService.cs",
+              "ToolTip": "D:\\Webdevc#\\HospitalManagementSolution\\Hospital.Core\\Interfaces\\IDoctorService.cs",
+              "RelativeToolTip": "Hospital.Core\\Interfaces\\IDoctorService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T17:50:15.244Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Webdevc#\\HospitalManagementSolution\\Hospital.ConsoleApp\\Program.cs",
+              "RelativeDocumentMoniker": "Hospital.ConsoleApp\\Program.cs",
+              "ToolTip": "D:\\Webdevc#\\HospitalManagementSolution\\Hospital.ConsoleApp\\Program.cs",
+              "RelativeToolTip": "Hospital.ConsoleApp\\Program.cs",
+              "ViewState": "AgIAANQAAAAAAAAAAAAUwAsBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T07:12:10.629Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "D:\\Webdevc#\\HospitalManagementSolution\\Hospital.Core\\Interfaces\\IRepository.cs",
+              "RelativeDocumentMoniker": "Hospital.Core\\Interfaces\\IRepository.cs",
+              "ToolTip": "D:\\Webdevc#\\HospitalManagementSolution\\Hospital.Core\\Interfaces\\IRepository.cs",
+              "RelativeToolTip": "Hospital.Core\\Interfaces\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T04:44:35.325Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Hospital.Infrastructure.csproj",
+              "DocumentMoniker": "D:\\Webdevc#\\HospitalManagementSolution\\Hospital.Infrastructure\\Hospital.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "Hospital.Infrastructure\\Hospital.Infrastructure.csproj",
+              "ToolTip": "D:\\Webdevc#\\HospitalManagementSolution\\Hospital.Infrastructure\\Hospital.Infrastructure.csproj",
+              "RelativeToolTip": "Hospital.Infrastructure\\Hospital.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-03T07:16:03.286Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IPatientService.cs",
+              "DocumentMoniker": "D:\\Webdevc#\\HospitalManagementSolution\\Hospital.Core\\Interfaces\\IPatientService.cs",
+              "RelativeDocumentMoniker": "Hospital.Core\\Interfaces\\IPatientService.cs",
+              "ToolTip": "D:\\Webdevc#\\HospitalManagementSolution\\Hospital.Core\\Interfaces\\IPatientService.cs",
+              "RelativeToolTip": "Hospital.Core\\Interfaces\\IPatientService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T17:50:27.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\Webdevc#\\HospitalManagementSolution\\Hospital.Infrastructure\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Hospital.Infrastructure\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\Webdevc#\\HospitalManagementSolution\\Hospital.Infrastructure\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Hospital.Infrastructure\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T17:51:17.699Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Logger.cs",
+              "DocumentMoniker": "D:\\Webdevc#\\HospitalManagementSolution\\Hospital.Infrastructure\\Logging\\Logger.cs",
+              "RelativeDocumentMoniker": "Hospital.Infrastructure\\Logging\\Logger.cs",
+              "ToolTip": "D:\\Webdevc#\\HospitalManagementSolution\\Hospital.Infrastructure\\Logging\\Logger.cs",
+              "RelativeToolTip": "Hospital.Infrastructure\\Logging\\Logger.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T17:50:58.09Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Hospital.Application.csproj",
+              "DocumentMoniker": "D:\\Webdevc#\\HospitalManagementSolution\\Hospital.Application\\Hospital.Application.csproj",
+              "RelativeDocumentMoniker": "Hospital.Application\\Hospital.Application.csproj",
+              "ToolTip": "D:\\Webdevc#\\HospitalManagementSolution\\Hospital.Application\\Hospital.Application.csproj",
+              "RelativeToolTip": "Hospital.Application\\Hospital.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-03T07:15:24.577Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\Webdevc#\\HospitalManagementSolution\\Hospital.Infrastructure\\Class1.cs",
+              "RelativeDocumentMoniker": "Hospital.Infrastructure\\Class1.cs",
+              "ToolTip": "D:\\Webdevc#\\HospitalManagementSolution\\Hospital.Infrastructure\\Class1.cs",
+              "RelativeToolTip": "Hospital.Infrastructure\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T07:11:35.006Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\Webdevc#\\HospitalManagementSolution\\Hospital.Application\\Class1.cs",
+              "RelativeDocumentMoniker": "Hospital.Application\\Class1.cs",
+              "ToolTip": "D:\\Webdevc#\\HospitalManagementSolution\\Hospital.Application\\Class1.cs",
+              "RelativeToolTip": "Hospital.Application\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T07:11:10.075Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\Webdevc#\\HospitalManagementSolution\\Hospital.Core\\Class1.cs",
+              "RelativeDocumentMoniker": "Hospital.Core\\Class1.cs",
+              "ToolTip": "D:\\Webdevc#\\HospitalManagementSolution\\Hospital.Core\\Class1.cs",
+              "RelativeToolTip": "Hospital.Core\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T07:03:58.612Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{269a02dc-6af8-11d3-bdc4-00c04f688e50}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

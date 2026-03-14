@@ -1,0 +1,17 @@
+D:\Webdevc#\HospitalManagementSolution\Hospital.Infrastructure\bin\Debug\net8.0\Hospital.Infrastructure.deps.json
+D:\Webdevc#\HospitalManagementSolution\Hospital.Infrastructure\bin\Debug\net8.0\Hospital.Infrastructure.runtimeconfig.json
+D:\Webdevc#\HospitalManagementSolution\Hospital.Infrastructure\bin\Debug\net8.0\Hospital.Infrastructure.dll
+D:\Webdevc#\HospitalManagementSolution\Hospital.Infrastructure\bin\Debug\net8.0\Hospital.Infrastructure.pdb
+D:\Webdevc#\HospitalManagementSolution\Hospital.Infrastructure\bin\Debug\net8.0\Hospital.Core.dll
+D:\Webdevc#\HospitalManagementSolution\Hospital.Infrastructure\bin\Debug\net8.0\Hospital.Core.pdb
+D:\Webdevc#\HospitalManagementSolution\Hospital.Infrastructure\obj\Debug\net8.0\Hospital.Infrastructure.csproj.AssemblyReference.cache
+D:\Webdevc#\HospitalManagementSolution\Hospital.Infrastructure\obj\Debug\net8.0\Hospital.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\Webdevc#\HospitalManagementSolution\Hospital.Infrastructure\obj\Debug\net8.0\Hospital.Infrastructure.AssemblyInfoInputs.cache
+D:\Webdevc#\HospitalManagementSolution\Hospital.Infrastructure\obj\Debug\net8.0\Hospital.Infrastructure.AssemblyInfo.cs
+D:\Webdevc#\HospitalManagementSolution\Hospital.Infrastructure\obj\Debug\net8.0\Hospital.Infrastructure.csproj.CoreCompileInputs.cache
+D:\Webdevc#\HospitalManagementSolution\Hospital.Infrastructure\obj\Debug\net8.0\Hospital.DEEB3E34.Up2Date
+D:\Webdevc#\HospitalManagementSolution\Hospital.Infrastructure\obj\Debug\net8.0\Hospital.Infrastructure.dll
+D:\Webdevc#\HospitalManagementSolution\Hospital.Infrastructure\obj\Debug\net8.0\refint\Hospital.Infrastructure.dll
+D:\Webdevc#\HospitalManagementSolution\Hospital.Infrastructure\obj\Debug\net8.0\Hospital.Infrastructure.pdb
+D:\Webdevc#\HospitalManagementSolution\Hospital.Infrastructure\obj\Debug\net8.0\Hospital.Infrastructure.genruntimeconfig.cache
+D:\Webdevc#\HospitalManagementSolution\Hospital.Infrastructure\obj\Debug\net8.0\ref\Hospital.Infrastructure.dll

@@ -1,0 +1,137 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Registration</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <audio controls>
+        <source src="audio.mp3" type="audio/mpeg" type="audio/mp3">
+    </audio>
+    <video controls width="320" height="240">
+        <source src="video.mp4" type="video/mp4">
+    </video>
+
+
+    <h3> Student Registration Form</h3>
+
+    <form action="submit.php" method="post">
+        <table border="1">
+            <tr>
+                <td><label for="name">Name:</label></td>
+                <td><input type="text" id="name" name="name" required /></td>
+            </tr>
+            <tr>
+                <td><label for="email">Email:</label></td>
+                <td><input type="email" id="email" name="email" required /></td>
+            </tr>
+            <tr>
+                <td><label for="age">Age:</label></td>
+                <td><input type="number" id="age" name="age" required /></td>
+            </tr>
+            <tr>
+                <td><label for="password">Password:</label></td>
+                <td><input type="password" id="password" name="password" required /></td>
+            </tr>
+
+            <tr>
+                <td>Gender:
+                    <input type="radio" name="gender" value="male" id="male" />
+                    <input type="radio" name="gender" value="female" id="female" />
+                    <input type="radio" name="gender" value="other" id="other" />      
+                </td> 
+            </tr>
+
+            <tr>
+                <td><label for="country">Country:</label></td>
+                <td>
+                    <select id="country" name="country" required>
+                        <option value="">Select Country</option>
+                        <option value="usa">USA</option>
+                        <option value="canada">Canada</option>
+                        <option value="uk">UK</option>
+                        <option value="australia">Australia</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td colspan="2" align="center">
+                    <input type="submit" value="Register" />
+                </td>
+            </tr>
+</table>
+    </form>
+
+
+
+    <img src="Screenshot 2026-01-27 120315.png" alt="Description of image" width="300" />
+
+    <table border="1">
+        <tr>
+            <th>Name</th>
+            <th>Age</th>
+        </tr>
+        <tr>
+            <td>Alice</td>
+            <td>30</td>
+        </tr>
+        <tr>
+            <td>Bob</td>
+            <td>25</td>
+        </tr>
+    </table>
+
+    <h1> Main Heading</h1>
+    <h2> Sub Heading</h2>
+    <h3> Section Title</h3>
+    <h4> Smaller Title</h4>
+    <h5> Even Smaller</h5>
+    <h6> very small</h6>
+
+    <p> This is a simple paragraph</p>
+
+    <b> Bold Text</b><br />
+    <strong> Strong Text</strong><br />
+    <i> Italic Text</i><br />
+    <em>Emphasized Text</em><br />
+    <u> Underlined Text</u><br />
+    <small>Small Text</small><br />
+    <mark>Highlightened</mark><br />
+
+    <del> Deleted Text</del><br />
+    <ins> Inserted Text</ins><br />
+    <sub>Subscript Text</sub><br />
+    <sup>Superscript Text</sup><br />
+
+
+
+
+    <a href="https://www.google.com" target="_blank">Visit Example</a><br />
+    <a href="Contact.html">Go to Contact Page</a>
+    <h2>Unorded List</h2>
+    <ul>
+        <li>Apple</li>
+        <li>Banana</li>
+        <li>Cherry</li>
+    </ul>
+    <h2>Ordered List</h2>
+    <ol>
+        <li>First Item</li>
+        <li>Second Item</li>
+        <li>Third Item</li>
+    </ol>
+    <h2>Definition List</h2>
+    <dl>
+        <dt>HTML</dt>
+        <dd>HyperText Markup Language</dd>
+        <dt>CSS</dt>
+        <dd>Cascading Style Sheets</dd>
+        <dt>JS</dt>
+        <dd>JavaScript</dd>
+    </dl>
+</body>
+</html>

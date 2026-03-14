@@ -1,0 +1,13 @@
+wwwroot\box-model.html
+wwwroot\complete-flexbox.html
+wwwroot\Contact.html
+wwwroot\index.html
+wwwroot\Screenshot 2026-01-27 120315.png
+wwwroot\style.css
+wwwroot\animations.html
+D:\Webdevc#\webapp\webapp\wwwroot\box-model.html
+D:\Webdevc#\webapp\webapp\wwwroot\complete-flexbox.html
+D:\Webdevc#\webapp\webapp\wwwroot\Contact.html
+D:\Webdevc#\webapp\webapp\wwwroot\index.html
+D:\Webdevc#\webapp\webapp\wwwroot\style.css
+D:\Webdevc#\webapp\webapp\wwwroot\animations.html

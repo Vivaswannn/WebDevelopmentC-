@@ -1,0 +1,11 @@
+D:\Webdevc#\HospitalManagementSolution\Hospital.Core\bin\Debug\net8.0\Hospital.Core.deps.json
+D:\Webdevc#\HospitalManagementSolution\Hospital.Core\bin\Debug\net8.0\Hospital.Core.dll
+D:\Webdevc#\HospitalManagementSolution\Hospital.Core\bin\Debug\net8.0\Hospital.Core.pdb
+D:\Webdevc#\HospitalManagementSolution\Hospital.Core\obj\Debug\net8.0\Hospital.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\Webdevc#\HospitalManagementSolution\Hospital.Core\obj\Debug\net8.0\Hospital.Core.AssemblyInfoInputs.cache
+D:\Webdevc#\HospitalManagementSolution\Hospital.Core\obj\Debug\net8.0\Hospital.Core.AssemblyInfo.cs
+D:\Webdevc#\HospitalManagementSolution\Hospital.Core\obj\Debug\net8.0\Hospital.Core.csproj.CoreCompileInputs.cache
+D:\Webdevc#\HospitalManagementSolution\Hospital.Core\obj\Debug\net8.0\Hospital.Core.dll
+D:\Webdevc#\HospitalManagementSolution\Hospital.Core\obj\Debug\net8.0\refint\Hospital.Core.dll
+D:\Webdevc#\HospitalManagementSolution\Hospital.Core\obj\Debug\net8.0\Hospital.Core.pdb
+D:\Webdevc#\HospitalManagementSolution\Hospital.Core\obj\Debug\net8.0\ref\Hospital.Core.dll
